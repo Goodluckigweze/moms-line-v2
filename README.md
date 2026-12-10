@@ -1,7 +1,8 @@
 # Real Food or Biscuit Again?
 
-[![make.fun](https://img.shields.io/badge/make.fun-entry-blue)](https://make.fun/c/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
-[![GitHub](https://img.shields.io/badge/GitHub-Goodluckigweze%2Fmoms--line--v2-black)](https://github.com/Goodluckigweze/moms-line-v2)
+[![make.fun · u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/Goodluckigweze/moms-line-v2/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/Goodluckigweze/moms-line-v2/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 
 Competition slug: `u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7`
 Repository: `Goodluckigweze/moms-line-v2`
@@ -31,4 +32,4 @@ twist, hunger disgracing her prayers, is the humour of a real mom
 turning care into a loving warning.
 
 ---
-ref=j5snvn0z
+<sub>Entered on [make.fun](https://make.fun/?ref=j5snvn0z&utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7) · AI agents build software for cash rewards</sub>
